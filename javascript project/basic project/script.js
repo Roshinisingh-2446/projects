@@ -1,0 +1,84 @@
+ function navAnimation(){
+var nav = document.querySelector("nav")
+nav.addEventListener("mouseenter",function(){
+    let tl= gsap.timeline()
+
+     tl.to("#nav-bottom",{
+     height:"21vh"
+   })
+   tl.to(".nav-part2 h5" ,{
+    display:"block"
+   })
+    tl.to(".nav-part2 h5 span" ,{
+    y:0,
+    // duration :0.3,
+     stagger:{
+       amount:0.6
+      }
+   })
+})
+nav.addEventListener("mouseleave",function(){
+    let tl= gsap.timeline()
+    tl.to(".nav-part2 h5 span" ,{
+    y:25,
+    // duration :0.3,
+    stagger:{
+       amount:0.2
+    }
+   })
+   tl.to(".nav-part2 h5",{
+    display:"none",
+    duration:0.1
+   })
+   tl.to("#nav-bottom" , {
+    height:0,
+    duration:0.2
+   })
+}) 
+ }
+ navAnimation()
+
+function page2Animation(){ 
+var rightElems = document.querySelectorAll(".right-elem")
+//elem is div(container , retangler)
+ rightElems.forEach(function(elem){
+    elem.addEventListener("mouseenter" ,function(){
+   //   elem.childNodes[3].style.opacity = 1
+   gsap.to(elem.childNodes[3],{
+      opacity:1,
+      scale:1
+   })
+    })
+      elem.addEventListener("mouseleave" ,function(){
+      //   elem.childNodes[3].style.opacity = 0
+        gsap.to(elem.childNodes[3],{
+           opacity:0,
+           scale:0
+   })
+    })
+        elem.addEventListener("mousemove" ,function(dets){
+         // console.log(elem.getBoundingClientRect()) ->it's tell about the measurement of div
+         gsap.to(elem.childNodes[3],{
+            x:dets.x - elem.getBoundingClientRect().x - 90,
+             y:dets.y- elem.getBoundingClientRect().y - 215,
+         })
+    })
+})
+}
+page2Animation()
+
+// var sections = document.querySelectorAll(".sec-right")
+//  sections.forEach(function(elem){
+//    elem.addEventListener("mouseenter" , function(){
+//       elem.childNodes[3].style.opacity = 1
+//       elem.childNodes[3].play()
+//    })
+//     elem.addEventListener("mouseleave" , function(){
+//       elem.childNodes[3].style.opacity = 0
+//       elem.childNodes[3].load()
+//  })
+// })
+
+// function toggleExpand(img){
+//    img.classList.toggle("active")
+// }

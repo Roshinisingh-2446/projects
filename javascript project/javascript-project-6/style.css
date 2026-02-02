@@ -1,0 +1,52 @@
+/* project-1 */
+/* *{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body, html{
+    height:100%;
+    width:100%;
+    background-color: black;
+    color:#fff;
+}
+h1{
+    margin:20px;
+}
+.start{
+    margin: 30px;
+    border: 2px solid black;
+    border-radius: 10px;
+    font-size: 30px;
+    padding: 10px;
+}
+.stop{
+    margin: 30px;
+    border: 2px solid black;
+    border-radius: 10px;
+    font-size: 30px;
+    padding: 10px;
+} */
+
+/* project - 2 */
+table,
+th,
+td{
+ border :1px solid #e7e7e7;
+}
+.project{
+    background-color: #1c1c1c;
+    color:#ffffff;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    height:100vh;
+
+}
+.color{
+    color:aliceblue;
+    display: flex;
+    flex-direction: row;
+}

@@ -1,0 +1,62 @@
+*{
+ margin:0;
+ padding:0;
+ box-sizing: border-box;
+ font-family:  sans-serif;
+ color: #fff;
+}
+body , html {
+    height:100%;
+    width:100%;
+   
+}
+.page1{
+     height:100%;
+     width:100%;
+     background-color:black;
+     display: flex;
+     align-items: center;
+     flex-direction: column;
+}
+.page2{
+    width:900px;
+    height:650px;
+    background-color:rgb(60, 59, 59);
+    margin-top: 2%;
+     display: flex;
+     align-items: center;
+     flex-direction: column;
+    
+}
+.page2 ,p{
+    margin-top: 35px;
+}
+.page2 , form {
+    margin:30px;
+}
+.guess{
+     margin:30px;
+}
+.guessfield {
+     margin:30px;
+     height:60px;
+     width:250px;
+     color: black;
+     font-size: 20px;
+     font-weight: 300;
+
+}
+.guesssubmit{
+     margin-left:30px;
+     color: #fff;
+     background-color: black;
+     height :50px;
+     width:150px;
+     border-radius : 8px;
+     font-size: 20px;
+     font-weight: 200;
+     padding:10px;
+}
+.resultParas{
+    font-size: 20px;
+}
